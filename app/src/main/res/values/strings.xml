@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="app_name">Plantara</string>
+
+    <string name="kembali">← Kembali</string>
+
+    <string name="kasir_tani">Kasir Tani</string>
+
+    <string name="pilih_produk">
+        Pilih produk yang dibeli pelanggan
+    </string>
+
+    <string name="tomat">Tomat</string>
+    <string name="cabai">Cabai</string>
+    <string name="bawang">Bawang</string>
+
+    <string name="stok_0">Stok: 0</string>
+
+    <string name="zero">0</string>
+
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+
+    <string name="rp0">Rp0</string>
+
+    <string name="total_belanja">
+        Total Belanja
+    </string>
+
+    <string name="uang_dibayar">
+        Uang dibayar
+    </string>
+
+    <string name="hitung_kembalian">
+        HITUNG KEMBALIAN
+    </string>
+
+    <string name="kembalian">
+        Kembalian
+    </string>
+
+    <string name="simpan_transaksi">
+        SIMPAN TRANSAKSI
+    </string>
+
+</resources>
